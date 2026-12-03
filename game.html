@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fff4fa" />
+    <title>doki speaker</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html" aria-label="Back to chapter menu">
+          <span class="brand-mark" aria-hidden="true">💖</span>
+          <span>doki speaker</span>
+        </a>
+        <span class="level-pill"><span class="level-dot"></span> VISUAL NOVEL</span>
+      </header>
+
+      <section class="game-card" id="game-card" aria-labelledby="game-title" hidden>
+        <div class="chapter-heading">
+          <div class="chapter-kicker" id="chapter-setting">ACADEMIA LEGACY</div>
+          <h1 id="game-title"><span id="chapter-number">Chapter 1:</span> <span id="chapter-title">The Little Blue Bird</span></h1>
+        </div>
+
+        <div class="speech-progress" id="speech-progress" hidden>
+          <div class="progress-row">
+            <span class="progress-label">WORDS SPOKEN</span>
+            <span class="progress-count"><span id="spoken-count">0</span> <span class="count-divider">/</span> <span id="total-count">0</span> WORDS</span>
+          </div>
+          <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progress-fill"></div></div>
+        </div>
+
+        <div class="character-stage" aria-live="polite" aria-label="Codex Chan, your reading companion">
+          <div class="character-glow" aria-hidden="true"></div>
+          <div class="character-face" id="character-face" aria-hidden="true">😋</div>
+        </div>
+
+        <div class="passage-card" aria-label="Paragraph to read">
+          <div class="passage-decoration" aria-hidden="true">“</div>
+          <div class="score-display" id="score-display" hidden><span class="score-sparkle" aria-hidden="true">✦</span><span id="score-label">Score: 0%</span><span class="score-sparkle" aria-hidden="true">✦</span></div>
+          <div class="dialogue-speaker" id="dialogue-speaker" hidden></div>
+          <p id="dialogue-line" class="dialogue-line" hidden></p>
+          <p id="passage" class="passage"></p>
+          <div class="passage-footer" id="reading-meta"><span class="read-time"><span aria-hidden="true">◷</span> ABOUT <span id="reading-time">10</span> SECONDS</span><span class="level-tag" id="reading-difficulty">EASY DOES IT</span></div>
+        </div>
+
+        <div class="feedback" id="feedback" aria-live="polite">Ready when you are ✨</div>
+        <div class="actions">
+          <button class="listen-button" id="listen-button" type="button"><span class="mic-icon" aria-hidden="true">🎙</span><span id="button-label">Start reading</span><span class="button-arrow" aria-hidden="true">→</span></button>
+          <button class="retry-button" id="retry-button" type="button" hidden>↻ Retry</button>
+          <a class="menu-button" id="menu-button" href="index.html" hidden>Back to chapters</a>
+        </div>
+        <p class="tip" id="tip"><span aria-hidden="true">✦</span> Speak at your own pace. You can try again anytime.</p>
+      </section>
+
+      <p class="load-status" id="game-loading">Loading chapter…</p>
+      <section class="load-error" id="chapter-load-error" hidden>
+        <h1>Chapter unavailable</h1>
+        <p>We couldn’t load that chapter. Go back to the menu and choose another one.</p>
+        <a class="menu-button" href="index.html">Back to chapters</a>
+      </section>
+
+      <footer class="page-footer" id="chapter-footer">ACADEMIA LEGACY <span>·</span> STORY MODE</footer>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

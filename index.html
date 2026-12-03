@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fff4fa" />
+    <title>doki speaker — Chapters</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell menu-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html" aria-label="doki speaker home">
+          <span class="brand-mark" aria-hidden="true">💖</span>
+          <span>doki speaker</span>
+        </a>
+        <span class="level-pill"><span class="level-dot"></span> VISUAL NOVEL</span>
+      </header>
+
+      <section class="chapter-menu" aria-labelledby="menu-title">
+        <div class="menu-heading">
+          <div class="chapter-kicker">ACADEMIA LEGACY</div>
+          <h1 id="menu-title">Choose a chapter</h1>
+          <p>Pick a story and read it aloud with Codex Chan.</p>
+        </div>
+        <div class="chapter-grid" id="chapter-list" aria-live="polite"></div>
+        <p class="menu-status" id="menu-status" aria-live="polite">Loading chapters…</p>
+      </section>
+
+      <footer class="page-footer">ACADEMIA LEGACY <span>·</span> YOUR STORY STARTS HERE</footer>
+    </main>
+    <script src="menu.js"></script>
+  </body>
+</html>

@@ -1,0 +1,105 @@
+{
+  "id": "chapter-01",
+  "number": 1,
+  "title": "The Little Blue Bird",
+  "setting": "Academia Legacy",
+  "backgroundImage": "assets/school_outdoor_background.jfif",
+  "difficulty": {
+    "stars": 1,
+    "label": "Easy"
+  },
+  "performanceSpeaker": "codex",
+  "characters": {
+    "codex": {
+      "name": "Codex Chan",
+      "idleFace": "😋",
+      "listeningFace": "👂",
+      "errorFace": "😟"
+    },
+    "user": {
+      "name": "You",
+      "idleFace": "🙂"
+    }
+  },
+  "dialogue": {
+    "opening": [
+      { "speaker": "codex", "text": "Good morning!", "face": "😊" },
+      { "speaker": "codex", "text": "Are you ready for speaking today?", "face": "😉" },
+      { "speaker": "user", "text": "Uhm... Yeah...", "face": "🤭" },
+      { "speaker": "codex", "text": "Good! Just read whatever you can, okay?", "face": "☺️" },
+      { "speaker": "user", "text": "Okay.", "face": "🙂" }
+    ],
+    "afterReading": [
+      { "speaker": "codex", "text": "That was a tough one, huh? You stuck with it, though. 😊", "face": "😌" },
+      { "speaker": "user", "text": "I’ll keep practicing!", "face": "🙂" },
+      { "speaker": "codex", "text": "That’s the spirit! You finished this little chapter! 🌟", "face": "🥰" }
+    ],
+    "chapterComplete": {
+      "speaker": "codex",
+      "text": "Chapter complete! You can head back to the chapter menu whenever you’re ready.",
+      "face": "😀",
+      "ending": true
+    },
+    "replay": {
+      "speaker": "codex",
+      "text": "All right, let’s visit that little bird again!",
+      "face": "😉"
+    }
+  },
+  "speechText": {
+    "text": "On a quiet morning, Mia found a tiny blue bird resting beside her window. She opened the curtain, smiled softly, and watched it fly toward the bright sky.",
+    "estimatedSeconds": 10,
+    "difficulty": "EASY DOES IT"
+  },
+  "performanceResponses": [
+    {
+      "min": 100,
+      "max": 100,
+      "band": "100%",
+      "text": "You read every word perfectly! Even the school clock stopped to listen. You’re awesome!",
+      "face": "🥰"
+    },
+    {
+      "min": 85,
+      "max": 99,
+      "band": "~90%",
+      "text": "Wow, not bad! That little blue bird is impressed.",
+      "face": "😮"
+    },
+    {
+      "min": 75,
+      "max": 84,
+      "band": "~80%",
+      "text": "Okay! Your reading is starting to find its wings.",
+      "face": "🙂"
+    },
+    {
+      "min": 65,
+      "max": 74,
+      "band": "~70%",
+      "text": "Could be better. A few words are still hiding in the branches.",
+      "face": "😐"
+    },
+    {
+      "min": 45,
+      "max": 64,
+      "band": "~60%",
+      "text": "Go back and read more. We can help the bird find its way home.",
+      "face": "😕"
+    },
+    {
+      "min": 1,
+      "max": 44,
+      "band": "~30%",
+      "text": "Go back and read more. The bird flew past a few words!",
+      "face": "😣"
+    },
+    {
+      "min": 0,
+      "max": 0,
+      "band": "0%",
+      "text": "Not a word landed that time! Even the bird is waiting for another try.",
+      "face": "😫"
+    }
+  ]
+}
